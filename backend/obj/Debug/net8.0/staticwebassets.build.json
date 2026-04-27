@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "a9/lwMn+iusz0mlDSY8MotO+Gd8vU+cmyoRlvvSgMUs=",
+  "Source": "livekit-backend",
+  "BasePath": "_content/livekit-backend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

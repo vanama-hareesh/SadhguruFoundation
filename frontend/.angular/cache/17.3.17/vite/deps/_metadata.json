@@ -1,0 +1,49 @@
+{
+  "hash": "9e1c921f",
+  "configHash": "c4f2916b",
+  "lockfileHash": "93e1adba",
+  "browserHash": "6f23b9a3",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "e8b0a02c",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "58253d49",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "4d1c6d7f",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "77121397",
+      "needsInterop": false
+    },
+    "livekit-client": {
+      "src": "../../../../../node_modules/livekit-client/dist/livekit-client.esm.mjs",
+      "file": "livekit-client.js",
+      "fileHash": "79dfa248",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-6PJADWDY": {
+      "file": "chunk-6PJADWDY.js"
+    },
+    "chunk-FNUPRVDQ": {
+      "file": "chunk-FNUPRVDQ.js"
+    },
+    "chunk-BJWEDLTQ": {
+      "file": "chunk-BJWEDLTQ.js"
+    }
+  }
+}
